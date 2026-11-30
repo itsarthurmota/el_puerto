@@ -17,6 +17,16 @@ Durante o desenvolvimento na matéria de **PROJETOS**, aprendi e apliquei **Java
 - **JavaScript (Vanilla):** Manipulação do DOM e eventos de scroll/clique para animação do cabeçalho e menu mobile.
 - **Google Fonts:** Tipografias *Poppins* e *Noto Sans*.
 
+## Anexos
+<img width="1918" height="953" alt="image" src="https://github.com/user-attachments/assets/5d62f29e-a15c-4d51-b3a9-ecabcda012cf" />
+
+<img width="1911" height="952" alt="image" src="https://github.com/user-attachments/assets/9dacd8f2-3f11-4089-9a5d-0dc7e7daa3c8" />
+
+<img width="1896" height="951" alt="image" src="https://github.com/user-attachments/assets/7d450203-3764-4ae0-8655-d305d4d70716" />
+
+<img width="489" height="898" alt="image" src="https://github.com/user-attachments/assets/1748d351-cc0b-495c-9292-9213ab2c8504" />
+
+
 ##  Estrutura de Arquivos
 
 ```text
