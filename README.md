@@ -6,6 +6,8 @@ Landing page responsiva desenvolvida para o restaurante **El Puerto**, especiali
 
 Projeto desenvolvido na matéria de **LIMA** do curso no **SENAI**, com o objetivo de aplicar conceitos de estruturação web, design responsivo e interatividade sem dependência de frameworks externos.
 
+O site já se encontra hospedado no github pages >>>>>>> https://itsarthurmota.github.io/el_puerto/
+
 Durante o desenvolvimento na matéria de **PROJETOS**, aprendi e apliquei **JavaScript** na prática para criar:
 - **Header animado ao rolar:** Alteração dinâmica de tamanho, sombra e efeito de desfoque (*backdrop-filter*) conforme o scroll da página.
 - **Menu hambúrguer responsivo:** Controle de abertura e fechamento da navegação para dispositivos móveis (como Android), incluindo atributos de acessibilidade (`aria-expanded`).
